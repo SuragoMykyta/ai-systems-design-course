@@ -1,0 +1,45 @@
+schema_version: "1.0"
+proposal_id: lab01-boundary-learning-knowledge-system
+status: approved
+personal_domain: Computer networks and software development notes as a possible later non-sensitive academic
+  extension
+intended_learning_outcome: Trace technical concepts from registered course sources to reviewed canonical
+  concept records, typed semantic relations, missing prerequisites, unresolved questions, and evidence-grounded
+  answers stored in a student-owned external Markdown vault.
+non_goals:
+  - Autonomously approving AI proposals, directly mutating canonical Markdown vault knowledge without
+    a digest-bound student decision, or treating derived indexes, graph views, or chat outputs as canonical
+    state.
+  - Replacing the fixed technical learning knowledge system with a general personal-information assistant,
+    foundation-model training pipeline, subject-folder vault hierarchy, or medical, financial, legal,
+    or safety-critical decision system.
+governance:
+  ai_role: Propose a bounded system description and expose uncertainty without accepting changes.
+  deterministic_role: Validate the candidate, bind the decision to its digest, and apply only approved
+    content.
+  human_role: Review meaning and explicitly approve or reject the proposal before application.
+usefulness_condition: AI-assisted candidate proposals help the student surface candidate concepts, potential
+  duplicates, contradictions, missing prerequisites, and typed relations across registered sources while
+  keeping every accepted answer traceable to canonical source citations and reporting insufficient evidence
+  when support is absent.
+material_risk: Structurally valid AI proposals can still contain misattributed source claims, overstated
+  typed relations, or rubber-stamped interpretations if semantic review treats passing schema validation
+  as proof of factual accuracy.
+non_ai_baseline: Manually maintaining ordinary Markdown source, concept, and question files in record-type
+  folders with domain tags and hand-written links, inspected with plain-text search, Obsidian, and deterministic
+  schema checks without AI proposal generation.
+uncertainty: The finalized controlled typed-relation vocabulary, full later record schemas, retrieval
+  quality thresholds, and whether AI proposal assistance measurably improves concept reconciliation over
+  the manual Markdown baseline have not yet been empirically established.
+required_evidence:
+  - Passing deterministic environment checks, public tests, structural validation of the candidate proposal,
+    refused premature apply before approval, and digest-bound generation of the accepted boundary contract.
+  - Completed student semantic review answers, an explicit student-recorded approval bound to the proposal
+    SHA-256 digest, and the registered Module 01 source record in the external Markdown vault resolving
+    course_path at the recorded 40-character course_commit.
+accepted:
+  source_proposal: boundary-proposal.yaml
+  proposal_sha256: 7fdebd4bfbdfbd22ab3c3be6b8e8c2785230fd80001826da4ed59bc89e0eed56
+  approved_by: Mykyta Surago
+  approved_at: "2026-12-12T20:58:49.658800+00:00"
+  applied_at: "2026-12-12T20:58:49.940594+00:00"
