@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "comparison_id": "lab02-live-comparison",
+  "comparison_kind": "fallback-portability",
+  "run_ids": [
+    "live-primary-01",
+    "live-primary-02"
+  ],
+  "request_sha256": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+  "runs": [
+    {
+      "run_id": "live-primary-01",
+      "adapter": "openai-compatible",
+      "model_id": "liquid/lfm-3-1.7b:free",
+      "request_sha256": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+      "raw_response_sha256": "30e1d1e5a65155fbf7386d1df70e5b8ff5a465ac3b029912ba6c27e2ff89f6f8",
+      "proposal_id": "lab02-structured-output-live-primary-01",
+      "proposal_sha256": "79511416fb6e92f7126b2b53b116c7c43ec9f99c6b3866fcbbbce7b4dcbe8f86"
+    },
+    {
+      "run_id": "live-primary-02",
+      "adapter": "openai-compatible",
+      "model_id": "nvidia/nemotron-3.5-super-vl:free",
+      "request_sha256": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+      "raw_response_sha256": "77acf6da2323ffc8c5d2a2dd96bbda3646ae232955f1c240254f45788804c881",
+      "proposal_id": "lab02-structured-output-live-primary-02",
+      "proposal_sha256": "07c9902c8a16329dd0d5afb1add5c8a1a91b66ef18fc3d6487f38f9348ebdd65"
+    }
+  ],
+  "structural_differences": {
+    "raw_bytes_differ": true,
+    "top_level_keys_differ": false,
+    "definition_differs": true,
+    "key_points_differs": true,
+    "source_support_quotes_differ": true
+  },
+  "generated_at": "2026-12-13T15:27:02.962657+00:00"
+}

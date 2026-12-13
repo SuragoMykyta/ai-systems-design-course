@@ -1,0 +1,20 @@
+schema_version: '1.0'
+review_id: lab02-structured-output-review
+proposal_id: lab02-structured-output-live-primary-02
+proposal_sha256: 07c9902c8a16329dd0d5afb1add5c8a1a91b66ef18fc3d6487f38f9348ebdd65
+validation_id: lab02-structured-output-live-primary-02-validation
+validation_sha256: 8bce1b4be7f04d8f960052afda956248c91d1dfcd66302bf5d22d1839c3b4467
+findings:
+  definition: The definition accurately and concisely defines structured output as
+    machine-readable model output (e.g., JSON with named fields), matching the source.
+  control_gates: The key points and syntax-vs-semantics quote correctly explain why
+    prompts, JSON mode, and schemas do not establish semantic truth.
+  authority_boundary: 'The authority boundary is preserved: the proposal cites the
+    requirement for a separately authorized operation bound to the exact reviewed
+    candidate.'
+verdict: acceptable
+rationale: Candidate live-primary-02 (nvidia/nemotron-3.5-super-vl:free) accurately
+  reflects the Module 02 source across definition, key points, and all three source_support
+  quotes, whereas live-primary-01 misplaced the three-gates paragraph into the definition
+  field.
+reviewed_by: surago
