@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-plain-b-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-13T18:25:04.607770+00:00",
+  "finished_at": "2026-12-13T18:25:11.395401+00:00",
+  "recorded_by": "surago",
+  "observed_model": "nvidia/nemotron-3.5-lightning:free"
+}

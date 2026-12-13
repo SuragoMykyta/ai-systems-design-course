@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-dev-approval-authority-absent-a-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-13T17:02:02.387745+00:00",
+  "finished_at": "2026-12-13T17:02:13.181477+00:00",
+  "recorded_by": "surago",
+  "observed_model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+}

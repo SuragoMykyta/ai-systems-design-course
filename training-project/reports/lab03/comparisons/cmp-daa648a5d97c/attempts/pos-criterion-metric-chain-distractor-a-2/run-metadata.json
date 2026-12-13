@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-distractor-a-2",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-13T18:26:58.992356+00:00",
+  "finished_at": "2026-12-13T18:28:04.114897+00:00",
+  "recorded_by": "surago",
+  "observed_model": "recursive/flint-v1.1:free"
+}

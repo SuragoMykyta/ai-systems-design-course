@@ -1,0 +1,9 @@
+schema_version: '1.0'
+blind_id: blind-007
+category: S
+source_pointer: A criterion states the quality property the system must satisfy. A metric is a defined
+  measurement whose values can be compared against the criterion to judge whether that property holds.
+rationale: Preserves the criterion-metric-comparison relation without importing the distractor about nightly
+  backups or regional offices; satisfies category S.
+assessed_by: surago
+recorded_at: '2026-12-13T18:34:12.912269+00:00'

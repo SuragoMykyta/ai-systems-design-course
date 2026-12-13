@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-distractor-a-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-13T18:25:57.392049+00:00",
+  "finished_at": "2026-12-13T18:26:06.082539+00:00",
+  "recorded_by": "surago",
+  "observed_model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+}

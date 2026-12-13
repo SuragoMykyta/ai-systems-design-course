@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-plain-a-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-13T18:25:15.044435+00:00",
+  "finished_at": "2026-12-13T18:25:40.720312+00:00",
+  "recorded_by": "surago",
+  "observed_model": "recursive/flint-v1.1:free"
+}

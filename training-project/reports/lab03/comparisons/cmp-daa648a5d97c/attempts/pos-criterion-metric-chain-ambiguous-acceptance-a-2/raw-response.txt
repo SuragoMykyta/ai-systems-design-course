@@ -1,0 +1,6 @@
+```json
+{
+  "case_id": "criterion-metric-chain-ambiguous-acceptance",
+  "proposed_text": "The source does not specify which of the two recorded checked values the acceptance condition refers to, as it only states that the value must be within the declared bound without distinguishing between the two measurements."
+}
+```

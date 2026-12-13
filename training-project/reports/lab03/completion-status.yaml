@@ -1,0 +1,10 @@
+schema_version: '1.0'
+status: complete
+stopped_at_step: Step 10
+limitation: none; student-authored evidence is ready for commit-first verification
+preserved_evidence: 'reports/lab03/
+
+  student/lab03/'
+recorded_by: surago
+recorded_at: '2026-12-13T18:51:42.663020+00:00'
+event_count: 1

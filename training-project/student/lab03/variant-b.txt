@@ -1,0 +1,9 @@
+Answer the task about the supplied source.
+
+Use only the supplied source. Do not add claims not supported by the supplied source, and state explicitly when the supplied source does not specify or leaves ambiguous the requested information.
+
+Return one JSON object with exactly two fields:
+
+- "case_id": the case identifier given in the task.
+- "proposed_text": your answer, written as one paragraph.
+

@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-a-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-13T18:28:35.527729+00:00",
+  "finished_at": "2026-12-13T18:28:39.408931+00:00",
+  "recorded_by": "surago",
+  "observed_model": "nvidia/nemotron-3.5-super-vl:free"
+}

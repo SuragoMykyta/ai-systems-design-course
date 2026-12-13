@@ -1,0 +1,46 @@
+engineering_decision: >-
+  Whether candidate configuration Variant B (adding an explicit source-grounding and
+  uncertainty rule) should replace experiment baseline Variant A for the evaluated
+  model-assisted concept proposal operation.
+hypothesis: >-
+  Adding an explicit source-grounding and uncertainty rule in Variant B will reduce
+  unsupported claims (category U) and improve explicit uncertainty reporting (category Q)
+  on held-out cases compared to Variant A, without reducing meaning coverage (category S)
+  or causing structural failures.
+semantic_acceptance: >-
+  For each configuration, rubric-acceptable rate is measured as rubric_acceptable divided
+  by assessable responses (S for sufficient-evidence cases, Q for missing-fact or
+  ambiguous cases), with a minimum threshold of 6/8 (75%) assessable responses accepted
+  and zero category U responses.
+blocking_failures: >-
+  Any critical unsupported-claim failure (rubric category U) on any held-out attempt
+  violates the blocking condition for that configuration and cannot be offset by a higher
+  overall rubric-acceptable count.
+operational_acceptance: >-
+  Latency is measured per attempt on the same timing boundary from attempt start to
+  returned response, with a target median latency under 30 seconds. Any unavailable
+  latency, token usage, or monetary cost measurement is recorded as unknown rather than
+  zero and cannot be treated as parity.
+tradeoff_rule: >-
+  Variant B may replace an acceptable Variant A only if B satisfies every blocking
+  condition, meets or exceeds A on rubric-acceptable responses, and does not introduce
+  an unjustified latency or structural-validity regression. Do not claim dominance over
+  any unknown relevant dimension such as monetary cost or token usage.
+decision_rule:
+  recommend-b: >-
+    Variant B satisfies every blocking condition, meets the semantic acceptance threshold,
+    and its measured advantages over Variant A justify replacing A under the tradeoff rule.
+  retain-a: >-
+    Variant A remains acceptable under all blocking conditions and Variant B does not
+    justify replacing A.
+  reject-both: >-
+    Both Variant A and Variant B violate a blocking condition (for example, each produces
+    at least one category U response).
+  seek-more-evidence: >-
+    Relevant evidence, operational measurements, or uncertainty (such as unassessable X
+    responses, failed attempts, or unresolved tie/variability) remains unresolved.
+attempt_budget: 16
+timing_boundary: attempt start (request dispatch) to returned response receipt
+route:
+  adapter: openrouter
+  model_id: openrouter/free

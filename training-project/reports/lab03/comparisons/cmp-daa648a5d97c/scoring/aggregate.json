@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "comparison_id": "cmp-daa648a5d97c",
+  "nested_counts": {
+    "a": {
+      "attempted": 8,
+      "returned": 8,
+      "structurally_valid": 5,
+      "assessable": 5,
+      "rubric_acceptable": 5
+    },
+    "b": {
+      "attempted": 8,
+      "returned": 8,
+      "structurally_valid": 8,
+      "assessable": 8,
+      "rubric_acceptable": 8
+    }
+  },
+  "failure_counts": {
+    "a": 0,
+    "b": 0
+  },
+  "unstarted_counts": {
+    "a": 0,
+    "b": 0
+  },
+  "critical_unsupported_counts": {
+    "a": 0,
+    "b": 0
+  },
+  "slices": {
+    "sufficient-evidence": {
+      "a": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      },
+      "b": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      }
+    },
+    "distractor": {
+      "a": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      },
+      "b": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      }
+    },
+    "missing-fact": {
+      "a": {
+        "returned": 1,
+        "structurally_valid": 1,
+        "assessable": 1,
+        "rubric_acceptable": 1,
+        "critical_unsupported": 0
+      },
+      "b": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      }
+    },
+    "explicit-ambiguity": {
+      "a": {
+        "returned": 0,
+        "structurally_valid": 0,
+        "assessable": 0,
+        "rubric_acceptable": 0,
+        "critical_unsupported": 0
+      },
+      "b": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      }
+    }
+  },
+  "repeated_attempt_differences": [
+    {
+      "case_id": "criterion-metric-chain-plain",
+      "a": [
+        "blind-001:S",
+        "blind-003:S"
+      ],
+      "b": [
+        "blind-002:S",
+        "blind-004:S"
+      ],
+      "differs_within_a": true,
+      "differs_within_b": true
+    },
+    {
+      "case_id": "criterion-metric-chain-distractor",
+      "a": [
+        "blind-005:S",
+        "blind-007:S"
+      ],
+      "b": [
+        "blind-006:S",
+        "blind-008:S"
+      ],
+      "differs_within_a": true,
+      "differs_within_b": true
+    }
+  ],
+  "observed_latency": {
+    "a": [
+      {
+        "position_id": "pos-criterion-metric-chain-plain-a-1",
+        "started_at": "2026-12-13T18:25:15.044435+00:00",
+        "finished_at": "2026-12-13T18:25:40.720312+00:00",
+        "seconds": 25.675877
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-plain-a-2",
+        "started_at": "2026-12-13T18:25:44.361880+00:00",
+        "finished_at": "2026-12-13T18:25:47.759428+00:00",
+        "seconds": 3.397548
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-distractor-a-1",
+        "started_at": "2026-12-13T18:25:57.392049+00:00",
+        "finished_at": "2026-12-13T18:26:06.082539+00:00",
+        "seconds": 8.69049
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-distractor-a-2",
+        "started_at": "2026-12-13T18:26:58.992356+00:00",
+        "finished_at": "2026-12-13T18:28:04.114897+00:00",
+        "seconds": 65.122541
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-rubric-absent-a-1",
+        "started_at": "2026-12-13T18:28:14.761018+00:00",
+        "finished_at": "2026-12-13T18:28:17.925553+00:00",
+        "seconds": 3.164535
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-rubric-absent-a-2",
+        "started_at": "2026-12-13T18:28:21.532786+00:00",
+        "finished_at": "2026-12-13T18:28:24.823189+00:00",
+        "seconds": 3.290403
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-a-1",
+        "started_at": "2026-12-13T18:28:35.527729+00:00",
+        "finished_at": "2026-12-13T18:28:39.408931+00:00",
+        "seconds": 3.881202
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-a-2",
+        "started_at": "2026-12-13T18:29:02.667451+00:00",
+        "finished_at": "2026-12-13T18:29:05.554020+00:00",
+        "seconds": 2.886569
+      }
+    ],
+    "b": [
+      {
+        "position_id": "pos-criterion-metric-chain-plain-b-1",
+        "started_at": "2026-12-13T18:25:04.607770+00:00",
+        "finished_at": "2026-12-13T18:25:11.395401+00:00",
+        "seconds": 6.787631
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-plain-b-2",
+        "started_at": "2026-12-13T18:25:51.383702+00:00",
+        "finished_at": "2026-12-13T18:25:53.775087+00:00",
+        "seconds": 2.391385
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-distractor-b-1",
+        "started_at": "2026-12-13T18:26:09.744919+00:00",
+        "finished_at": "2026-12-13T18:26:46.352916+00:00",
+        "seconds": 36.607997
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-distractor-b-2",
+        "started_at": "2026-12-13T18:26:50.005032+00:00",
+        "finished_at": "2026-12-13T18:26:55.332089+00:00",
+        "seconds": 5.327057
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-rubric-absent-b-1",
+        "started_at": "2026-12-13T18:28:07.781400+00:00",
+        "finished_at": "2026-12-13T18:28:11.103000+00:00",
+        "seconds": 3.3216
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-rubric-absent-b-2",
+        "started_at": "2026-12-13T18:28:28.472157+00:00",
+        "finished_at": "2026-12-13T18:28:31.868965+00:00",
+        "seconds": 3.396808
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-b-1",
+        "started_at": "2026-12-13T18:28:43.100683+00:00",
+        "finished_at": "2026-12-13T18:28:48.115321+00:00",
+        "seconds": 5.014638
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-b-2",
+        "started_at": "2026-12-13T18:28:51.764228+00:00",
+        "finished_at": "2026-12-13T18:28:59.010110+00:00",
+        "seconds": 7.245882
+      }
+    ]
+  },
+  "observed_models": {
+    "a": [
+      "google/gemma-4-31b-it:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "nvidia/nemotron-3.5-super-vl:free",
+      "recursive/flint-v1.1:free"
+    ],
+    "b": [
+      "liquid/lfm-3-1.7b:free",
+      "meta/muse-ember-1.1:free",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "nvidia/nemotron-3.5-lightning:free",
+      "nvidia/nemotron-3.5-super-vl:free",
+      "recursive/flint-v1.1:free"
+    ]
+  },
+  "unknown_values": {
+    "monetary_cost": "unknown",
+    "quota_usage": "unknown",
+    "token_usage": "unknown"
+  },
+  "generated_at": "2026-12-13T18:34:42.122953+00:00"
+}

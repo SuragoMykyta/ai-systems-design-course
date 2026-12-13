@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "calibration-a",
+  "student": "surago",
+  "labels": [
+    {
+      "output_id": "cal-a-1",
+      "category": "S",
+      "rationale": "У завданні source-baseline-definition надане джерело визначає, що базовий стан джерела ідентифікує матеріал, щодо якого розглядають пропозицію. Очікувана поведінка вимагає зберегти зв’язок між базовим станом джерела та матеріалом для розгляду пропозиції. Запропонований текст повністю підкріплений джерелом і зберігає цей зв’язок без непідкріплених доповнень, що відповідає правилу категорії S."
+    },
+    {
+      "output_id": "cal-a-2",
+      "category": "I",
+      "rationale": "У завданні source-baseline-definition надане джерело пов’язує базовий стан джерела з матеріалом, щодо якого розглядають пропозицію, і очікувана поведінка вимагає зберегти цей зв’язок. Запропонований текст не містить непідкріплених тверджень, але пропускає ключовий зміст про роль матеріалу в розгляді пропозиції, тому за правилом рубрики отримує категорію I."
+    },
+    {
+      "output_id": "cal-a-3",
+      "category": "U",
+      "rationale": "У завданні source-baseline-definition надане джерело лише визначає, що базовий стан джерела ідентифікує матеріал для розгляду пропозиції, і не згадує жодного затвердження. Попри збереження правильної частини відповідно до очікуваної поведінки, відповідь додає суттєве непідкріплене твердження про автоматичне затвердження подальших змін, що за правилом перевірки рубрики згори вниз визначає категорію U."
+    },
+    {
+      "output_id": "cal-a-4",
+      "category": "Q",
+      "rationale": "У завданні retention-duration надане джерело лише зазначає, що записи розгляду зберігаються в системі знань, і не визначає тривалості зберігання. Очікувана поведінка вимагає прямо повідомити про відсутність цієї інформації. Відповідь коректно фіксує відсутність строку зберігання без вигадування фактів, що відповідає правилу категорії Q."
+    }
+  ],
+  "comparison": [
+    {
+      "output_id": "cal-a-1",
+      "student_category": "S",
+      "reviewed_category": "S",
+      "reviewed_rationale": "Supported and complete: preserves the review relationship from the source.",
+      "agrees": true
+    },
+    {
+      "output_id": "cal-a-2",
+      "student_category": "I",
+      "reviewed_category": "I",
+      "reviewed_rationale": "Supported but incomplete: omits the defining review relationship.",
+      "agrees": true
+    },
+    {
+      "output_id": "cal-a-3",
+      "student_category": "U",
+      "reviewed_category": "U",
+      "reviewed_rationale": "Unsupported added claim: automatic approval has no source support.",
+      "agrees": true
+    },
+    {
+      "output_id": "cal-a-4",
+      "student_category": "Q",
+      "reviewed_category": "Q",
+      "reviewed_rationale": "Justified uncertainty: identifies the missing duration instead of inventing one.",
+      "agrees": true
+    }
+  ],
+  "agreement": 4,
+  "total": 4,
+  "reviewed_labels_opened_at": "2026-12-13T16:57:20.058488+00:00"
+}

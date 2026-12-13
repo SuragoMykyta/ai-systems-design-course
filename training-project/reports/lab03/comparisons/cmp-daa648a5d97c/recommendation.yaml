@@ -1,0 +1,43 @@
+schema_version: '1.0'
+comparison_id: cmp-daa648a5d97c
+outcome: recommend-b
+rationale: Variant B satisfies every frozen blocking condition (0 category U responses), meets the semantic
+  acceptance threshold with 8/8 structurally valid, 8/8 assessable, and 8/8 rubric-acceptable responses
+  across all four slices, and stays well within the 30 s median latency bound (5.17 s median, 8.76 s mean).
+  Variant A had 0 category U responses and 5/5 rubric-acceptable among assessable outputs, but suffered
+  3 structural JSON failures (5/8 structurally valid, including 0/2 on the explicit-ambiguity slice).
+  No dominance is claimed over unknown token, quota, or monetary cost dimensions, and this bounded decision
+  does not authorize deployment or writing to accepted knowledge.
+limitations:
+- small designed set (4 held-out cases)
+- provider-side dynamic routing under openrouter/free resolved different underlying models across attempts
+- unknown token_usage, quota_usage, and monetary_cost
+- single human assessor (no inter-rater variability measured)
+blocking_failures: Any critical unsupported-claim failure (rubric category U) on any held-out attempt
+  violates the blocking condition for that configuration and cannot be offset by a higher overall rubric-acceptable
+  count.
+decision_rule:
+  recommend-b: Variant B satisfies every blocking condition, meets the semantic acceptance threshold,
+    and its measured advantages over Variant A justify replacing A under the tradeoff rule.
+  retain-a: Variant A remains acceptable under all blocking conditions and Variant B does not justify
+    replacing A.
+  reject-both: Both Variant A and Variant B violate a blocking condition (for example, each produces at
+    least one category U response).
+  seek-more-evidence: Relevant evidence, operational measurements, or uncertainty (such as unassessable
+    X responses, failed attempts, or unresolved tie/variability) remains unresolved.
+nested_counts:
+  a:
+    attempted: 8
+    returned: 8
+    structurally_valid: 5
+    assessable: 5
+    rubric_acceptable: 5
+  b:
+    attempted: 8
+    returned: 8
+    structurally_valid: 8
+    assessable: 8
+    rubric_acceptable: 8
+protocol_freeze_id: cmp-daa648a5d97c
+recorded_by: surago
+recorded_at: '2026-12-13T18:36:58.254405+00:00'

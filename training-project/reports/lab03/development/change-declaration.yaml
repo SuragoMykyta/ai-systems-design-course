@@ -1,0 +1,10 @@
+changed_property: source-grounding and uncertainty rule
+mechanism: Variant A contains no explicit rule restricting claims to the supplied source or requiring
+  explicit uncertainty when information is absent or ambiguous. Adding an explicit source-grounding and
+  uncertainty rule in Variant B is intended to suppress unsupported additions (U) and prompt explicit
+  reporting of missing or ambiguous facts (Q) without altering the task or two-field JSON output contract.
+declared_factors:
+- source-grounding and uncertainty rule
+variant_a_sha256: d765770175309f6014f3af33d845b730aa0d7323fccd57403e8146be4dc352ee
+variant_b_sha256: aa9c11dc9303e492db689303d2b785bd103127c108c71eea8604ac51cf8cdb2c
+recorded_at: '2026-12-13T17:12:14.393085+00:00'

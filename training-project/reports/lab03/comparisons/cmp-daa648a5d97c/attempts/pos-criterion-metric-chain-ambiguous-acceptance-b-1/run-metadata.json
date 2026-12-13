@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-b-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-13T18:28:43.100683+00:00",
+  "finished_at": "2026-12-13T18:28:48.115321+00:00",
+  "recorded_by": "surago",
+  "observed_model": "meta/muse-ember-1.1:free"
+}

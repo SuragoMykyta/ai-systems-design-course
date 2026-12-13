@@ -1,0 +1,1 @@
+{"case_id": "criterion-metric-chain-ambiguous-acceptance", "proposed_text": "The supplied source does not specify which measurement the acceptance condition refers to, because it states that the note records two checked values for the same run and does not say which one the declared bound applies to."}

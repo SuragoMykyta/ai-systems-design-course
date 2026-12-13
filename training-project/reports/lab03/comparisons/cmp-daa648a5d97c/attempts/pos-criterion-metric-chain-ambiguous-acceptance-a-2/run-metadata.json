@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-a-2",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-13T18:29:02.667451+00:00",
+  "finished_at": "2026-12-13T18:29:05.554020+00:00",
+  "recorded_by": "surago",
+  "observed_model": "google/gemma-4-31b-it:free"
+}

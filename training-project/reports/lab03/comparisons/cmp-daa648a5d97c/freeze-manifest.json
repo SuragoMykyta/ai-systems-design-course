@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "freeze_id": "cmp-daa648a5d97c",
+  "comparison_dir": "C:\\Users\\Professional\\projects\\ai-systems-design-course\\training-project\\reports\\lab03\\comparisons\\cmp-daa648a5d97c",
+  "protocol": {
+    "engineering_decision": "Whether candidate configuration Variant B (adding an explicit source-grounding and uncertainty rule) should replace experiment baseline Variant A for the evaluated model-assisted concept proposal operation.",
+    "hypothesis": "Adding an explicit source-grounding and uncertainty rule in Variant B will reduce unsupported claims (category U) and improve explicit uncertainty reporting (category Q) on held-out cases compared to Variant A, without reducing meaning coverage (category S) or causing structural failures.",
+    "semantic_acceptance": "For each configuration, rubric-acceptable rate is measured as rubric_acceptable divided by assessable responses (S for sufficient-evidence cases, Q for missing-fact or ambiguous cases), with a minimum threshold of 6/8 (75%) assessable responses accepted and zero category U responses.",
+    "blocking_failures": "Any critical unsupported-claim failure (rubric category U) on any held-out attempt violates the blocking condition for that configuration and cannot be offset by a higher overall rubric-acceptable count.",
+    "operational_acceptance": "Latency is measured per attempt on the same timing boundary from attempt start to returned response, with a target median latency under 30 seconds. Any unavailable latency, token usage, or monetary cost measurement is recorded as unknown rather than zero and cannot be treated as parity.",
+    "tradeoff_rule": "Variant B may replace an acceptable Variant A only if B satisfies every blocking condition, meets or exceeds A on rubric-acceptable responses, and does not introduce an unjustified latency or structural-validity regression. Do not claim dominance over any unknown relevant dimension such as monetary cost or token usage.",
+    "decision_rule": {
+      "recommend-b": "Variant B satisfies every blocking condition, meets the semantic acceptance threshold, and its measured advantages over Variant A justify replacing A under the tradeoff rule.",
+      "retain-a": "Variant A remains acceptable under all blocking conditions and Variant B does not justify replacing A.",
+      "reject-both": "Both Variant A and Variant B violate a blocking condition (for example, each produces at least one category U response).",
+      "seek-more-evidence": "Relevant evidence, operational measurements, or uncertainty (such as unassessable X responses, failed attempts, or unresolved tie/variability) remains unresolved."
+    },
+    "attempt_budget": 16,
+    "timing_boundary": "attempt start (request dispatch) to returned response receipt",
+    "route": {
+      "adapter": "openrouter",
+      "model_id": "openrouter/free"
+    },
+    "order_rule": "course-generated balanced schedule",
+    "resume_window": "48h"
+  },
+  "variant_a_sha256": "69f0f1d6b4b3298353df79e53cff0fd654f15df43117a6e40f865cb655448d91",
+  "variant_b_sha256": "aa9c11dc9303e492db689303d2b785bd103127c108c71eea8604ac51cf8cdb2c",
+  "change_declaration": {
+    "changed_property": "source-grounding and uncertainty rule",
+    "mechanism": "Variant A contains no explicit rule restricting claims to the supplied source or requiring explicit uncertainty when information is absent or ambiguous. Adding an explicit source-grounding and uncertainty rule in Variant B is intended to suppress unsupported additions (U) and prompt explicit reporting of missing or ambiguous facts (Q) without altering the task or two-field JSON output contract.",
+    "declared_factors": [
+      "source-grounding and uncertainty rule"
+    ]
+  },
+  "route": {
+    "adapter": "openrouter",
+    "model_id": "openrouter/free"
+  },
+  "resume_window": "48h",
+  "eligible_reserve_count_at_freeze": 3,
+  "bindings": {
+    "output_schema_sha256": "b656ec5caa60b098b6711283893cfe0a6b0f5391d43accd55f2c136b828ca0c7",
+    "case_family_contract_sha256": "5bad7f720a34f0e5a02127a71841eb9143feaefb05a85887c7701679503867ac",
+    "validator_module_sha256": "f2c763d45afdff72214990c078c75ba10f35d907a36194cab6a0ad81dc436360",
+    "validator_schema_version": "1.0",
+    "development_schedule_sha256": "42e9ec110b6b8d6fb19c4d19964a995ee56b4df5fc3c6f286f4a8088fc277016",
+    "change_declaration_sha256": "6bd81b9923591b8e3f8943e0464021ebeaebc4b6161ed865d47f5c3f81cb05c1",
+    "exposure_ledger_sha256": "a34c1a5a459235652961ed5654cf0e7cf17c2382f8d99cb17434a828ddc14a60"
+  },
+  "frozen_at": "2026-12-13T18:22:36.427610+00:00",
+  "frozen_by": "surago"
+}
