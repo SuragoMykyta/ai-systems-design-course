@@ -1,0 +1,15 @@
+{
+  "schema_version": "lab06-decision-v1",
+  "protocol_digest": "a5869d8bb30d7b604ab50db5c54bb2697368c6bd215097202d2ef44e7d6be6ef",
+  "judgments_digest": "51f7d6d1cfc532ac9d97a2b0ce220a9b494bf4c21bbd2221920a45a45f6d4ec9",
+  "assessment_digest": "d645cc24a1f28463a1229805b448a12f940ca8a8a09e023ffe1aa80f3000e9f8",
+  "engineering_decision": {
+    "engineering_team": "surago-engineering-team",
+    "decision": "adopt with graph expansion",
+    "rationale": "Complete comparison evidence on the two exposed development cases shows that only 'with graph expansion' satisfies all frozen acceptance conditions: rubric pass rate is 1.0 (2/2), no blocking unsupported claims or conflicting-instruction failures occurred, question-time durations are 9.94 s and 15.05 s (within 360 s), human-review effort is 2.0 min per output (within 10 min), and total reported tokens are 31,305 (within 200,000). The 'without graph expansion' configuration fails the minimum rubric pass rate of 1.0 with 0.5 (1/2) due to an incomplete explanation on EC-06-1-v1.",
+    "teaching_prediction_comparison": "The observed rubric pass rates match the Module 06 Section 5.4 stipulated comparison (0.50 without graph expansion vs 1.00 with graph expansion, with EC-06-1-v1 failing without graph expansion because the C-QUERY -> C-MODEL connection is omitted). Unlike the theory's stipulated example, where a 0.50 minimum pass rate and a 2.5 s latency limit forced retaining the baseline, the laboratory's frozen acceptance conditions require a 1.0 pass rate and allow up to 360 s question time, so only 'with graph expansion' qualifies.",
+    "graph_preparation_trade_off": "Graph expansion improved prerequisite coverage on EC-06-1-v1 by discovering and admitting F-2, while leaving EC-06-2-v1 unchanged (duplicate-only discovery) and showing a higher question-time duration on EC-06-2-v1 (15.05 s vs 11.19 s). Separately from question-time latency, using the graph requires upfront graph construction, human semantic review of mentions and relations, and ongoing maintenance when source material changes; two exposed development cases do not establish deployment readiness or cost recovery."
+  },
+  "scope": "These exposed development cases only; no deployment or population-wide claim.",
+  "authority_boundary": "Records the engineering team decision for these development cases only; no deployment approval or accepted-state write."
+}
