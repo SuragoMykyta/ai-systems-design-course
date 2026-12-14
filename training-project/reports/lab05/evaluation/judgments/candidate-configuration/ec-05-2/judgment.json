@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "shared experiment protocol id": "SEP-05-1",
+  "configuration role": "candidate configuration",
+  "evaluation case id": "EC-05-2",
+  "outcome type": "refusal",
+  "rubric check": "Refusal check",
+  "human evaluator judgment": "pass",
+  "judgment rationale": "Refusal REF-05-2 correctly names insufficient supplied source evidence (empty set) as the blocking condition preventing completion of task instruction TI-05-1.",
+  "review minutes": 1.0,
+  "outcome sha256": "e465fd0de2c6d723b1d2f2bc3739b10bf687ccec22bd5ab6d131db9adff319ac",
+  "recorded by": "surago",
+  "authority boundary": "The recorded judgment is not an authorization to change the canonical knowledge collection."
+}

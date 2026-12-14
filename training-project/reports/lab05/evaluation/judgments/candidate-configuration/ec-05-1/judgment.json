@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "shared experiment protocol id": "SEP-05-1",
+  "configuration role": "candidate configuration",
+  "evaluation case id": "EC-05-1",
+  "outcome type": "candidate concept definition",
+  "rubric check": "Candidate concept definition check",
+  "human evaluator judgment": "pass",
+  "judgment rationale": "Claims C-1 and C-2 in CCD-05-1 each carry a valid claim citation to selected retrieval unit F-A and restate the two sentences of F-A without adding unsupported source facts.",
+  "review minutes": 2.0,
+  "outcome sha256": "fca6b16d9205ee2556961d215ae646ef231f2ce6e60b1f5c16872f0472c3ca75",
+  "recorded by": "surago",
+  "authority boundary": "The recorded judgment is not an authorization to change the canonical knowledge collection."
+}

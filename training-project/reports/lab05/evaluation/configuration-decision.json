@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "shared experiment protocol id": "SEP-05-1",
+  "bounded configuration decision": "adopt the candidate configuration",
+  "decision rationale": "Both the experiment baseline (rubric pass rate 1.00, retention permitted) and the candidate configuration (rubric pass rate 1.00, adoption permitted) satisfied all evaluated acceptance conditions under SEP-05-1 on EC-05-1, EC-05-2, and EC-05-3 with zero unsupported generations and valid refusals on EC-05-2 and EC-05-3. Because the candidate configuration uses the evidence-guarded instruction profile and passes all acceptance conditions, this bounded decision adopts the candidate configuration for these declared development cases only, without selecting a retrieval configuration or authorizing any write to the canonical knowledge collection.",
+  "rubric pass rates": {
+    "experiment baseline": 1.0,
+    "candidate configuration": 1.0
+  },
+  "candidate configuration role outcome": "adoption permitted",
+  "experiment baseline role outcome": "retention permitted",
+  "scope": "The bounded configuration decision rests on the declared development evaluation cases and supplies no held-out evidence.",
+  "authority boundary": "The bounded configuration decision does not select a retrieval configuration and authorizes no write to the canonical knowledge collection.",
+  "recorded by": "surago"
+}
